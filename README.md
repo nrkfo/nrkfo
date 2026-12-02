@@ -2,11 +2,6 @@
 
 I am the Head of Quality Control at **DS Multimedia CA**. In my work, I combine manufacturing quality assurance with software development, building tools to automate and optimize processes.
 
-### 👨‍💻 What I Do
-
-* Develop internal quality management systems (QMS) for manufacturing.
-* Explore 3D modeling and printing for prototyping and creating custom mechanical components.
-
 ### 🛠 Tech Stack & Tools
 
 **Languages:**
